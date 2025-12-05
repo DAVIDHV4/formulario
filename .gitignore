@@ -1,0 +1,10 @@
+# Ignorar carpetas de python
+__pycache__/
+*.pyc
+
+# Ignorar carpeta de subidas (IMPORTANTE)
+uploads/
+
+# Ignorar entornos virtuales (si creaste uno)
+venv/
+env/
